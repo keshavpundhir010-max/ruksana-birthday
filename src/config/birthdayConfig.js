@@ -1,154 +1,114 @@
-﻿/**
+/**
  * 🎀 HELLO KITTY BIRTHDAY CONFIGURATION 🎀
- * Best Friend Edition for Ruksana Chan!
- * Custom tailored with her real photos, iconic moments, and bestie energy!
+ * Romantic & Playful Girlfriend Edition for Rhean!
+ * Custom tailored with her adorable & funny photos and a heartfelt love letter.
  */
 
 export const BIRTHDAY_CONFIG = {
-  // 💖 Best Friend Details
-  GIRLFRIEND_NAME: "Ruksana",
-  GIRLFRIEND_NICKNAME: "Ruksana Channnn (The Iconic Legend) 🎀",
-  YOUR_NAME: "Your Partner in Crime",
-  BIRTHDAY_DATE: "Your Special Birthday",
-  HER_AGE: "Forever Iconic & Glowing",
+  // 💖 Girlfriend & Boyfriend Details
+  GIRLFRIEND_NAME: "Rhean",
+  GIRLFRIEND_NICKNAME: "My Pretty Little Pookie (CEO of My Heart) 🎀",
+  YOUR_NAME: "Your Boyfriend Who Adores You",
+  BIRTHDAY_DATE: "Rhean's National Holiday",
+  HER_AGE: "Forever Gorgeous & Silly",
 
   // 🐱 Mascot & Favicon Icon URL (Leave empty for custom inline Hello Kitty SVG)
   ICON_URL: "",
 
   // 🌸 Header & Welcome Hero
-  HERO_BADGE: "🎀 Certified Bestie Birthday Celebration 🎀",
-  HERO_HEADLINE: "Happy Birthday,",
-  HERO_SUBTITLE: "Welcome to your official Hello Kitty wonderland, Ruksana Channnn! A special corner of the internet dedicated to our funniest memories, biggest laughs, and the most legendary friendship ever! 🍰✨",
+  HERO_BADGE: "🎀 Official Holiday: Queen Rhean's Birthday! 🎀",
+  HERO_HEADLINE: "Happy Birthday, My Cutie",
+  HERO_SUBTITLE: "Welcome to your very own Hello Kitty love wonderland, Rhean! Built from scratch for the sweetest, funniest, prettiest girlfriend in the entire universe — prepare for chaotic memes, mini-games, and way too much affection! 🍰💖✨",
 
-  // 💌 The Best Friend Birthday Letter
+  // 💌 The Romantic Birthday Love Letter
   LETTER: {
-    ENVELOPE_SEAL_TEXT: "BESTIE LETTER 🎀",
-    TAG: "From Your Favorite Partner in Crime 💌",
-    TITLE: "To the Most Iconic, Hilarious, and Wonderful Bestie...",
+    ENVELOPE_SEAL_TEXT: "LOVE LETTER 💌",
+    TAG: "To My Favorite Girl in the World 💖",
+    TITLE: "To My Sweet, Silly, Gorgeous Girlfriend, Rhean...",
     PARAGRAPHS: [
-      "Happy Birthday, Ruksana Channnn! 🎂✨ Another year of being absolutely iconic, unstoppable, and wonderfully yourself! I wanted to put together something truly special for you — a little universe filled with Hello Kitty sweetness, good vibes, and all our most legendary memories together.",
-      "Thank you for being the kind of friend who makes every ordinary moment feel like an adventure. Whether it's sharing snacks, sending each other the most unhinged memes, laughing until our stomachs hurt, or just being there when it matters most — you make everything brighter.",
-      "I hope this year is overflowing with joy, delicious food, big wins, happy surprises, and every good thing you deserve. Because honestly? You are one of the most real, genuine, and hilarious people I know, and the world is straight-up better with you in it.",
-      "Happy Birthday Ruksana Chan!! Keep shining, keep slaying, and keep being the most legendary version of yourself. Here is to countless more adventures, inside jokes, and memories we have not made yet! 🎀🍕👑"
+      "Happy Birthday, my love, Rhean! 🎂💖 Today is all about celebrating the most amazing person I know — the girl who manages to steal my heart all over again every single day, whether you're looking breathtakingly pretty or making the funniest cross-eyed bear face imaginable.",
+      "Honestly, being with you feels like living inside my favorite comfort movie mixed with an endless comedy show. From our goofy little inside jokes and dramatic finger-puppet moments to the quiet times where just holding your hand feels like home, every single second with you is my favorite memory.",
+      "Thank you for loving me the way you do, for brightening my worst days just by existing, and for letting me love all your adorable, chaotic, lovable sides. You deserve every ounce of happiness, endless sweet treats, big warm hugs, and all your biggest dreams coming true this year.",
+      "Happy Birthday again, baby! I am so ridiculously lucky that out of everyone on this whole planet, I get to call you mine. Let's make this year your happiest, softest, and most unforgettable one yet. I love you more than words on this screen could ever hold! 🎀💗✨"
     ],
-    SIGN_OFF: "Forever your partner in crime & #1 hype person,",
-    STICKER: "🎀✨🍕👑"
+    SIGN_OFF: "Forever yours, today and always,",
+    STICKER: "🎀💖🍓🫶"
   },
 
-  // 📸 Personal Photo Gallery (9 Unique Photos with tailored captions)
+  // 📸 Personal Photo Gallery (5 Exclusive Photos Sent for Rhean — Funny & Lovely Titles!)
   PHOTOS: [
     {
       id: 1,
-      title: "The 99+ Moods of Ruksana Chan 🌀",
-      date: "Peak Chaos Hours",
-      caption: "Scientists still cannot explain how one human can produce this many distinct and iconic facial expressions in a 10-second span. Truly an elite specimen of pure personality.",
-      image: "/images/ruksana_collage.jpg",
-      category: "Memes",
-      initialHearts: 199,
-      tag: "🤡 Maximum Chaos"
+      title: "Who Let This Sparkly Bear Steal My Heart? 🐻💖",
+      date: "Peak Pookie Energy",
+      caption: "Most girls take serious aesthetic selfies. My girlfriend turns herself into a sparkly cross-eyed bear cub—and somehow makes me fall in love with her ten times harder. 100/10 adorable.",
+      image: "/images/rhean_bear_sticker.jpg",
+      category: "Silly & Sweet",
+      initialHearts: 240,
+      tag: "🐻 Glitter Bear Mode"
     },
     {
       id: 2,
-      title: "It's-a-Me, Birthday Ruksana! 🍄",
-      date: "Mushroom Kingdom Era",
-      caption: "Rocking the metallic pink Mario cap with the villain mustache. Bowser was too intimidated to even crash the party. 10/10 cosplay, 10/10 commitment, 10/10 bestie energy.",
-      image: "/images/ruksana_mario.jpg",
-      category: "Memes",
-      initialHearts: 142,
-      tag: "🧢 Mario Queen"
+      title: "Professor of Looking Way Too Pretty 🤓💘",
+      date: "20/20 Rizz Inspection",
+      caption: "Putting on the giant tortoise-shell glasses just to inspect my heart from two inches away. Equal parts nerdy, baddie, and completely impossible to resist.",
+      image: "/images/rhean_glasses_baddie.jpg",
+      category: "Baddie Vibes",
+      initialHearts: 215,
+      tag: "🤓 Certified Baddie"
     },
     {
       id: 3,
-      title: "Aggressively Hydrated with the Pink Jar 🧋",
-      date: "Cardboard Box Studio",
-      caption: "When someone says 'stay hydrated' so you pull out a 2-liter pink checkered mason jar with the giant straw and stare down everyone in the room. Iconic. Healthy. Powerful.",
-      image: "/images/ruksana_drink.jpg",
-      category: "Goofy",
-      initialHearts: 128,
-      tag: "🍓 100% Electrolytes"
+      title: "Exhibit A: Why My Brain Short-Circuits 😍🎀",
+      date: "Candid Heart-Thief",
+      caption: "That cute pink top, those big sparkling eyes, and that sweet little smile that instantly melts every thought out of my head. How am I supposed to act cool around you?!",
+      image: "/images/rhean_pookie_selfie.jpg",
+      category: "My Pretty Girl",
+      initialHearts: 310,
+      tag: "🌸 Pure Perfection"
     },
     {
       id: 4,
-      title: "Main Character Doing a Casual Stroll 🌿",
-      date: "Turquoise Era",
-      caption: "Absolutely unbothered. The turquoise traditional drip, trees lining the path, the whole cinematic aesthetic — she did NOT come to play. This is the main character walk of someone who has the whole world in their hands.",
-      image: "/images/ruksana_doublechin.jpg",
-      category: "Iconic",
-      initialHearts: 184,
-      tag: "✨ Ethnic Queen"
+      title: "Our Love (Sponsored by Hello Kitty & a Capybara) 🎀🫶",
+      date: "Official Couple Lore",
+      caption: "Our hands making a heart around a pink-hoodie Hello Kitty while an owl and a tiny capybara faithfully guard our romance. Literally the cutest frame in history.",
+      image: "/images/rhean_kitty_heart.jpg",
+      category: "Love & Kitty",
+      initialHearts: 289,
+      tag: "🫶 Pookie Approved"
     },
     {
       id: 5,
-      title: "Plotting the Most Legendary Plans 😈",
-      date: "5 Minutes Before Greatness",
-      caption: "That exact face she makes right before saying: 'Bro listen, I have an idea...' and you just know you are about to be part of the most memorable and chaotic thing ever. Pure genius energy.",
-      image: "/images/ruksana_smirk.jpg",
-      category: "Memes",
-      initialHearts: 165,
-      tag: "👀 Big Brain Energy"
-    },
-    {
-      id: 6,
-      title: "Ruksana in Her Glowing Era 🌸",
-      date: "Naturally Radiant",
-      caption: "No filter needed, no effort required — she just wakes up and absolutely glows. The soft light, the gentle smile, the effortless beauty. This is what peak Ruksana energy looks like and we are all blessed to witness it.",
-      image: "/images/ruksana_traditional.jpg",
-      category: "Wholesome",
-      initialHearts: 220,
-      tag: "🌸 Naturally Glowing"
-    },
-    {
-      id: 7,
-      title: "Main Character by the River 🌊",
-      date: "Wind in the Hair",
-      caption: "Looking like she belongs on an indie anime album cover while the river breeze does all the cinematic heavy lifting. This photo belongs in a museum.",
-      image: "/images/ruksana_aesthetic.jpg",
-      category: "Aesthetic",
-      initialHearts: 175,
-      tag: "📸 Movie Scene"
-    },
-    {
-      id: 8,
-      title: "Cozy Fleece Burrito Mode 🧸",
-      date: "Hibernation Season",
-      caption: "Bundled up in the fluffiest red fleece, completely unbothered by the outside world, radiating the most peaceful and wholesome energy imaginable. Absolute serotonin boost.",
-      image: "/images/ruksana_cozy.jpg",
-      category: "Wholesome",
-      initialHearts: 139,
-      tag: "☁️ Soft & Snuggly"
-    },
-    {
-      id: 9,
-      title: "Deep In Cinematic Thought 🎞️",
-      date: "Philosopher Hours",
-      caption: "Pondering the deep mysteries of the universe, such as: 'What should we eat next?' and 'Why is adulthood such a massive scam?' Certified big thinker right here.",
-      image: "/images/ruksana_vintage.jpg",
-      category: "Vibes",
-      initialHearts: 153,
-      tag: "🎬 Vintage Aura"
+      title: "Us If We Turned Into Tiny Finger Worms 🪱💕",
+      date: "Zero Braincells, All Love",
+      caption: "'Would you still love me if we were two tiny fingers with blushing faces?' Obviously yes, look how obnoxiously happy those little guys are together (>◡<)💗.",
+      image: "/images/rhean_finger_cuties.jpg",
+      category: "Silly & Sweet",
+      initialHearts: 256,
+      tag: "👉💗👈 Couple Goals"
     }
   ],
 
   // 🎂 Birthday Cake & Candles
   CAKE: {
-    TITLE: "Make a Birthday Wish, Ruksana! 🎂",
-    INSTRUCTION: "Click the glowing candles to blow them out and make your biggest birthday wish!",
-    BLOWN_MESSAGE: "✨ Your birthday wish has been launched into the cosmos! May this year be your most legendary one yet! 💖",
+    TITLE: "Make a Birthday Wish, My Love Rhean! 🎂",
+    INSTRUCTION: "Click each glowing candle to blow it out and make your sweetest birthday wish!",
+    BLOWN_MESSAGE: "✨ Your birthday wish is sealed with a kiss! May every dream of yours come true, baby! 💖",
     CANDLE_COUNT: 5
   },
 
-  // 🐾 Sanctuary Pets Dialogues (Best Friend Edition)
+  // 🐾 Sanctuary Pets Dialogues (Girlfriend Birthday Edition)
   PETS: {
     KITTY: {
       name: "Kitty White",
       title: "The Classic Bow Cutie",
       favoriteFood: "Fresh Strawberry Shortcake 🍰",
       dialogues: [
-        "Happy Birthday, Ruksana Channnn! You are an absolute legend! 🎀",
-        "Best friend alert! Sending you infinite high-fives and hugs! ✨",
-        "Can we share a giant slice of birthday cake, Ruksana? 🍰",
-        "You always have the most iconic energy! 🐾",
-        "Wishing you the coolest and most fun birthday today! 💕"
+        "Happy Birthday, Rhean!! You are your boyfriend's favorite person ever! 🎀",
+        "Sending the prettiest birthday girl a million warm hugs and kisses! ✨",
+        "Your smile is sweeter than my favorite strawberry shortcake, Rhean! 🍰",
+        "Hello Kitty officially crowns Rhean the Cutest Girlfriend Alive! 👑",
+        "Hope your birthday is overflowing with love and cute surprises! 💕"
       ]
     },
     CINNABUN: {
@@ -156,11 +116,11 @@ export const BIRTHDAY_CONFIG = {
       title: "Floppy-Eared Sky Puppy",
       favoriteFood: "Warm Cinnamon Rolls & Milk 🥛",
       dialogues: [
-        "Ruksana Chan! Look at me floating to celebrate your day! ☁️",
-        "Wiggle wiggle! Happy Birthday Ruksana!! 🐶",
-        "I brought fresh cinnamon rolls for the party! 🥐",
-        "You are the coolest friend in the whole universe! ⭐",
-        "Let us dance in the clouds today! 🎈"
+        "Rhean! Look at me floating on clouds to celebrate my favorite girl! ☁️",
+        "Wiggle wiggle! Happy Birthday beautiful Rhean!! 🐶💖",
+        "I baked extra-sweet cinnamon rolls just for you and your boyfriend! 🥐",
+        "Wait... why are you cuter than all of us combined?! ⭐",
+        "Let's celebrate the loveliest birthday girl in the universe! 🎈"
       ]
     },
     PUDDING: {
@@ -168,11 +128,11 @@ export const BIRTHDAY_CONFIG = {
       title: "Golden Sleepy Beret Pup",
       favoriteFood: "Custard Pudding & Cake 🍮",
       dialogues: [
-        "Yawn... Is it Ruksana's cake time yet? 🍮",
-        "I put on my best brown beret for you, Ruksana Chan! 👒",
-        "You give the best head pats! 🥰",
-        "Happy birthday to the most iconic bestie! 🍯",
-        "Can I nap right by your birthday presents? 💤"
+        "Yawn... Is it time for Rhean's birthday cuddles and cake yet? 🍮",
+        "I put on my fanciest brown beret for my favorite princess, Rhean! 👒",
+        "You and your boyfriend make the cutest couple ever! 🥰",
+        "Happy Birthday, sweetheart! Unlimited belly rubs & snacks today! 🍯",
+        "Can I curl up right next to your birthday gifts? 💤💖"
       ]
     }
   }

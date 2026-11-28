@@ -4,7 +4,7 @@ import { soundManager } from '../../utils/audioSynth';
 import confetti from 'canvas-confetti';
 import { Sparkles, PartyPopper } from 'lucide-react';
 
-export const BirthdayEntranceAnimation = ({ onComplete }) => {
+export const BirthdayEntranceAnimation = ({ girlfriendName = 'Rhean', onComplete }) => {
   const [isVisible, setIsVisible] = useState(true);
   const [isFadingOut, setIsFadingOut] = useState(false);
 
@@ -52,7 +52,7 @@ export const BirthdayEntranceAnimation = ({ onComplete }) => {
     };
     frame();
 
-    // Auto-fade after 6 seconds if not dismissed sooner
+    // Auto-fade after 6.5 seconds if not dismissed sooner
     const autoDismissTimer = setTimeout(() => {
       handleDismiss();
     }, 6500);
@@ -100,10 +100,10 @@ export const BirthdayEntranceAnimation = ({ onComplete }) => {
         🍰
       </div>
       <div className="absolute top-1/2 right-[6%] text-3xl sm:text-4xl animate-wiggle opacity-75 pointer-events-none">
-        🍄
+        🍓
       </div>
 
-      {/* Centerpiece: Floating Hello Kitty Mascot waving with balloons */}
+      {/* Centerpiece: Floating Hello Kitty Mascot */}
       <div className="relative mb-6 transform transition-transform duration-500 hover:scale-110">
         <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-full bg-white/90 border-4 border-pink-300 shadow-kawaii-lg flex items-center justify-center p-3 animate-bounceCute">
           <HelloKittyFace className="w-24 h-20 sm:w-28 sm:h-24 drop-shadow-md" />
@@ -112,16 +112,16 @@ export const BirthdayEntranceAnimation = ({ onComplete }) => {
           <HelloKittyBow className="w-12 h-12" />
         </div>
         <div className="absolute -bottom-2 -left-2 text-3xl animate-bounce">
-          🎉
+          💖
         </div>
       </div>
 
-      {/* Cascading Animated Typography: NO BOXES, PURE OPEN KAWAII ANIMATION */}
+      {/* Cascading Animated Typography */}
       <div className="text-center px-4 max-w-3xl">
         {/* Sub-badge line with sparkles */}
         <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-black tracking-widest text-pink-500 uppercase animate-pulse mb-3 drop-shadow-sm">
           <Sparkles className="w-4 h-4 text-amber-400" />
-          <span>✦ THE OFFICIAL BIRTHDAY CELEBRATION ✦</span>
+          <span>✦ SPECIAL BIRTHDAY CELEBRATION FOR MY GIRL ✦</span>
           <Sparkles className="w-4 h-4 text-amber-400" />
         </div>
 
@@ -130,17 +130,17 @@ export const BirthdayEntranceAnimation = ({ onComplete }) => {
           HAPPY BIRTHDAY
         </h1>
 
-        {/* Star Name: RUKSANA CHANNNN! */}
+        {/* Star Name: MY LOVE, RHEAN! */}
         <div className="mt-2 text-4xl sm:text-7xl lg:text-8xl font-black tracking-tight leading-tight">
           <span className="bg-gradient-to-r from-pink-500 via-rose-400 via-purple-500 to-pink-600 bg-clip-text text-transparent underline decoration-pink-300 decoration-wavy decoration-4 sm:decoration-8 drop-shadow-md animate-pulse">
-            RUKSANA CHANNNN!
+            {girlfriendName.toUpperCase()}!
           </span>{' '}
           <span className="inline-block animate-wiggle text-4xl sm:text-7xl">🎀</span>
         </div>
 
-        {/* Bestie Tagline */}
+        {/* Romantic & Playful Tagline */}
         <p className="mt-4 text-sm sm:text-lg font-bold text-pastel-berryLight max-w-xl mx-auto leading-relaxed animate-in fade-in duration-700">
-          To our unmatched, chaotic, hilarious, and sweetest bestie! 💖✨
+          To the prettiest, funniest, sweetest girlfriend in the whole universe! 💖✨
         </p>
       </div>
 
@@ -148,7 +148,7 @@ export const BirthdayEntranceAnimation = ({ onComplete }) => {
       <div className="mt-10 animate-bounce">
         <div className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-white/95 text-pastel-pinkDeep font-black text-xs sm:text-sm border-2 border-pink-300 shadow-kawaii hover:scale-105 transition-transform">
           <PartyPopper className="w-4 h-4 text-pink-500" />
-          <span>Click Anywhere to Enter Party 🎈 (Playing 🎶 for 30s)</span>
+          <span>Click Anywhere to Enter Your Surprise 🎈 (Playing 🎶 for 30s)</span>
         </div>
       </div>
     </div>

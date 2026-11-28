@@ -14,7 +14,7 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
   // Load custom letter from localStorage if present
   const [letterContent, setLetterContent] = useState(() => {
     try {
-      const saved = localStorage.getItem('hk_ruksana_letter_v3');
+      const saved = localStorage.getItem('hk_rhean_letter_v1');
       if (saved) return JSON.parse(saved);
     } catch (e) {}
     return {
@@ -102,7 +102,7 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
     setLetterContent(updated);
     setIsEditingLetter(false);
     try {
-      localStorage.setItem('hk_ruksana_letter_v3', JSON.stringify(updated));
+      localStorage.setItem('hk_rhean_letter_v1', JSON.stringify(updated));
     } catch (e) {}
   };
 
@@ -117,7 +117,7 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
     setEditText(original.paragraphs.join('\n\n'));
     setIsEditingLetter(false);
     try {
-      localStorage.removeItem('hk_ruksana_letter_v3');
+      localStorage.removeItem('hk_rhean_letter_v1');
     } catch (e) {}
   };
 
@@ -139,10 +139,10 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
           <HelloKittyBow className="w-4 h-4" />
         </div>
         <h2 className="text-3xl sm:text-4xl font-extrabold text-pastel-berry tracking-tight">
-          Make a Wish & Bestie Letter 🎂💌
+          Make a Wish & Love Letter 🎂💌
         </h2>
         <p className="mt-2 text-pastel-berryLight max-w-xl mx-auto text-sm sm:text-base">
-          Click the glowing candles to blow them out and make your biggest wish, then crack open the wax-sealed bestie envelope!
+          Click the glowing candles to blow them out and make a wish, then break the wax seal to open my birthday love letter to you!
         </p>
       </div>
 
@@ -229,7 +229,7 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
           </div>
         </div>
 
-        {/* RIGHT COLUMN: THE WAX-SEALED BESTIE ENVELOPE */}
+        {/* RIGHT COLUMN: THE WAX-SEALED LOVE ENVELOPE */}
         <div className="bg-white/85 backdrop-blur-md rounded-3xl p-6 sm:p-8 border-2 border-pink-200 shadow-kawaii flex flex-col items-center text-center relative">
           <div className="inline-flex items-center gap-1 text-xs font-black text-pink-600 bg-pink-50 px-3 py-1 rounded-full border border-pink-200 mb-4">
             <Mail className="w-3.5 h-3.5" />
@@ -237,10 +237,10 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
           </div>
 
           <h3 className="text-xl font-extrabold text-pastel-berry mb-2">
-            The Bestie Envelope 💌
+            My Love Letter for You 💌
           </h3>
           <p className="text-xs text-pastel-berryLight max-w-xs mb-6">
-            A special message written just for you, Ruksana Chan. Click the wax seal to break the seal and read it!
+            Written from the bottom of my heart for my favorite person, {girlfriendName}. Click the wax seal to open it!
           </p>
 
           {/* Envelope Graphic */}
@@ -258,7 +258,7 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
             </div>
 
             <span className="mt-4 text-xs font-bold text-pastel-berryLight group-hover:text-pink-600 transition-colors">
-              Click to Open Bestie Letter ✨
+              Click to Open Love Letter ✨
             </span>
           </div>
         </div>
@@ -336,7 +336,7 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
             {isEditingLetter ? (
               <div className="mt-4 space-y-3">
                 <label className="text-xs font-bold text-pastel-berryLight block">
-                  Customize your bestie message (double enter for new paragraphs):
+                  Customize your love letter (double enter for new paragraphs):
                 </label>
                 <textarea
                   rows={8}
@@ -393,7 +393,7 @@ export const BirthdayFinale = ({ isLetterOpen, setIsLetterOpen, girlfriendName, 
                 onClick={() => setIsLetterOpen(false)}
                 className="mt-6 w-full py-2.5 rounded-full bg-gradient-to-r from-pink-500 to-rose-400 text-white font-extrabold text-sm shadow-kawaii hover:scale-102 transition-transform"
               >
-                Keep This Letter in the Bestie Archives 🎀
+                Keep This Love Letter in My Heart 💖🎀
               </button>
             )}
           </div>

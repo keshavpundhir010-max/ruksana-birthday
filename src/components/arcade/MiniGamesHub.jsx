@@ -24,11 +24,11 @@ export const MiniGamesHub = () => {
           <HelloKittyBow className="w-4 h-4" />
         </div>
         <h2 className="text-3xl sm:text-4xl font-extrabold text-pastel-berry tracking-tight flex items-center justify-center gap-2">
-          <span>The Kawaii Arcade</span>
+          <span>The Kawaii Arcade (Play for Unlimited Kisses!)</span>
           <Gamepad2 className="w-8 h-8 text-pastel-pinkDeep animate-bounceCute" />
         </h2>
         <p className="mt-2 text-pastel-berryLight max-w-xl mx-auto text-sm sm:text-base">
-          3 custom-built mini-games made especially to celebrate you! Grab your toy hammer, test your memory, or catch some birthday cake!
+          3 custom mini-games built just for my favorite player! Grab your toy hammer, test your memory, or catch sweet birthday treats!
         </p>
       </div>
 

@@ -18,10 +18,10 @@ export default function App() {
   const [isLetterOpen, setIsLetterOpen] = useState(false);
   const [showPopupGreeting, setShowPopupGreeting] = useState(true);
 
-  // Profile state for Ruksana
+  // Profile state for Rhean
   const [profile, setProfile] = useState(() => {
     try {
-      const saved = localStorage.getItem('hk_ruksana_names_v3');
+      const saved = localStorage.getItem('hk_rhean_names_v1');
       if (saved) return JSON.parse(saved);
     } catch (e) {}
     return {
@@ -35,7 +35,7 @@ export default function App() {
   const handleUpdateProfile = (newProfile) => {
     setProfile(newProfile);
     try {
-      localStorage.setItem('hk_ruksana_names_v3', JSON.stringify(newProfile));
+      localStorage.setItem('hk_rhean_names_v1', JSON.stringify(newProfile));
     } catch (e) {}
   };
 
@@ -52,6 +52,7 @@ export default function App() {
       {/* 🎀 Full-Screen Celebratory Opening Animation (No boxes, pure kawaii splash!) */}
       {showPopupGreeting && (
         <BirthdayEntranceAnimation
+          girlfriendName={profile.girlfriendName}
           onComplete={() => setShowPopupGreeting(false)}
         />
       )}
@@ -102,9 +103,9 @@ export default function App() {
           <h1 className="text-4xl sm:text-6xl font-black text-pastel-berry tracking-tight leading-tight">
             {BIRTHDAY_CONFIG.HERO_HEADLINE}{' '}
             <span className="bg-gradient-to-r from-pink-500 via-rose-400 to-purple-600 bg-clip-text text-transparent underline decoration-pink-300 decoration-wavy decoration-2">
-              Ruksana Channnn!
+              {profile.girlfriendName}!
             </span>{' '}
-            🎀✨
+            🎀💖
           </h1>
 
           <p className="mt-4 text-sm sm:text-lg text-pastel-berryLight max-w-2xl mx-auto leading-relaxed font-medium">
@@ -117,7 +118,7 @@ export default function App() {
               onClick={() => scrollToSection('memories')}
               className="flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-pink-500 to-rose-400 text-white font-extrabold text-sm shadow-kawaii hover:scale-105 active:scale-95 transition-all"
             >
-              <span>The Ruksana Archives 📸</span>
+              <span>Cute & Silly Memories 📸💖</span>
             </button>
 
             <button
@@ -150,7 +151,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* 📸 SECTION 1: PHOTO GALLERY ("The Ruksana Archives") */}
+        {/* 📸 SECTION 1: PHOTO GALLERY ("The Rhean Hall of Fame") */}
         <PhotoGallery />
 
         {/* 🎮 SECTION 2: KAWAII ARCADE (3 Mini-Games) */}
@@ -163,7 +164,7 @@ export default function App() {
           onOpenSecretLetter={() => setIsLetterOpen(true)}
         />
 
-        {/* 🎂 SECTION 4: BIRTHDAY FINALE (Cake & Bestie Envelope) */}
+        {/* 🎂 SECTION 4: BIRTHDAY FINALE (Cake & Love Letter) */}
         <BirthdayFinale
           isLetterOpen={isLetterOpen}
           setIsLetterOpen={setIsLetterOpen}
@@ -180,17 +181,17 @@ export default function App() {
             <MascotIcon className="w-10 h-10" />
           </div>
           <p className="text-sm font-bold text-pastel-berry">
-            Handcrafted with infinite bestie appreciation for {profile.girlfriendName} 🎀✨
+            Handcrafted with infinite love & kisses for {profile.girlfriendName} 🎀💖
           </p>
           <p className="text-xs text-pastel-berryLight mt-1">
-            {profile.yourName} • Wishing you an epic, chaotic, and wonderful birthday! 🎉
+            {profile.yourName} • Happy Birthday to my favorite girl in the whole universe! 🎉💕
           </p>
           <div className="flex items-center justify-center gap-2 mt-4 text-lg">
             <span>🎀</span>
-            <span>🍄</span>
-            <span>🍕</span>
-            <span>🧋</span>
-            <span>👑</span>
+            <span>🍓</span>
+            <span>💖</span>
+            <span>🐻</span>
+            <span>🫶</span>
           </div>
         </div>
       </footer>

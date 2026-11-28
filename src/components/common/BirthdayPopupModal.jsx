@@ -4,7 +4,7 @@ import { soundManager } from '../../utils/audioSynth';
 import confetti from 'canvas-confetti';
 import { Sparkles, PartyPopper, Heart, X } from 'lucide-react';
 
-export const BirthdayPopupModal = ({ onOpen, friendName = "Ruksana Channnn" }) => {
+export const BirthdayPopupModal = ({ onOpen, girlfriendName = "Rhean" }) => {
   const [isOpen, setIsOpen] = useState(true);
 
   useEffect(() => {
@@ -76,20 +76,20 @@ export const BirthdayPopupModal = ({ onOpen, friendName = "Ruksana Channnn" }) =
         <h2 className="text-3xl sm:text-4xl font-black text-pastel-berry tracking-tight leading-snug">
           Happy Birthday, <br />
           <span className="bg-gradient-to-r from-pink-500 via-rose-400 to-purple-500 bg-clip-text text-transparent underline decoration-pink-300 decoration-wavy decoration-2">
-            Ruksana Channnn!!
+            My Sweet {girlfriendName}!!
           </span>{' '}
-          🎀✨
+          🎀💖
         </h2>
 
         <p className="mt-3 text-xs sm:text-sm text-pastel-berryLight max-w-sm mx-auto leading-relaxed font-medium">
-          Welcome to your official Hello Kitty wonderland! Built specially to celebrate our unmatched bestie moments, peak meme expressions, and unlimited laughs!
+          Welcome to your official Hello Kitty love wonderland! Built with all my heart to celebrate your cutest photos, funniest selfies, and your special day!
         </p>
 
-        {/* Cute Meme Tag Pill */}
+        {/* Cute Tag Pill */}
         <div className="mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl bg-white/90 border border-pink-200 shadow-sm text-xs font-bold text-pastel-berry">
-          <span>🧢 100% Certified Meme Queen</span>
+          <span>💖 #1 Girlfriend Award</span>
           <span>•</span>
-          <span>👑 Best Friend Level: MAX</span>
+          <span>👑 Cutie Level: INFINITE</span>
         </div>
 
         {/* Action Button: Enter Celebration */}
@@ -98,8 +98,8 @@ export const BirthdayPopupModal = ({ onOpen, friendName = "Ruksana Channnn" }) =
             onClick={handleClose}
             className="w-full py-3.5 px-6 rounded-full bg-gradient-to-r from-pink-500 via-rose-400 to-pink-600 text-white font-black text-sm sm:text-base shadow-kawaii hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2 group"
           >
-            <span>LET’S CELEBRATE, RUKSANA CHAN! 🥳</span>
-            <Sparkles className="w-4 h-4 text-yellow-200 group-hover:rotate-12 transition-transform" />
+            <span>LET’S CELEBRATE, {girlfriendName.toUpperCase()}! 🥳</span>
+            <Heart className="w-4 h-4 fill-white text-white group-hover:scale-110 transition-transform" />
           </button>
           <span className="text-[11px] text-pastel-berryLight font-semibold">
             (Turn your volume up for the chiptune birthday song! 🎶)

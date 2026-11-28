@@ -125,10 +125,10 @@ export const VirtualPetSanctuary = ({ happinessScore, setHappinessScore, onOpenS
           <HelloKittyBow className="w-4 h-4" />
         </div>
         <h2 className="text-3xl sm:text-4xl font-extrabold text-pastel-berry tracking-tight">
-          Kitty & Friends Sanctuary 🐾🌸
+          Kitty & Friends Sanctuary (Rhean's Cuddle Squad) 🐾🌸
         </h2>
         <p className="mt-2 text-pastel-berryLight max-w-xl mx-auto text-sm sm:text-base">
-          Pet them, feed them yummy treats, or dress them up in cute party accessories! Fill their Happiness Meter to 100% to unlock a secret birthday love letter!
+          Pet your Sanrio cuties, feed them treats, or dress them up! Fill their Happiness Meter to 100% to unlock my secret birthday love letter!
         </p>
 
         {/* Big Happiness Meter */}

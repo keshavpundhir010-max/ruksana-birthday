@@ -89,7 +89,7 @@ export const Navbar = ({
             onClick={() => scrollTo('memories')}
             className="px-3.5 py-1.5 rounded-full text-xs font-bold text-pastel-berry hover:bg-pastel-pinkLight hover:text-pastel-pinkVibrant transition-colors"
           >
-            📸 Archives
+            📸 Memories
           </button>
           <button
             onClick={() => scrollTo('arcade')}
@@ -101,13 +101,13 @@ export const Navbar = ({
             onClick={() => scrollTo('sanctuary')}
             className="px-3.5 py-1.5 rounded-full text-xs font-bold text-pastel-berry hover:bg-pastel-pinkLight hover:text-pastel-pinkVibrant transition-colors"
           >
-            🐾 Friends
+            🐾 Cutie Pets
           </button>
           <button
             onClick={() => scrollTo('finale')}
             className="px-3.5 py-1.5 rounded-full text-xs font-bold text-pastel-berry hover:bg-pastel-pinkLight hover:text-pastel-pinkVibrant transition-colors"
           >
-            🎂 Wish & Letter
+            🎂 Love Letter
           </button>
         </nav>
 
@@ -141,7 +141,7 @@ export const Navbar = ({
           {/* Happiness meter pill */}
           <button
             onClick={onOpenSecretLetter}
-            title={happinessScore >= 100 ? "Bestie Letter Unlocked! Click to read" : `Sanctuary Happiness: ${happinessScore}%`}
+            title={happinessScore >= 100 ? "Secret Love Letter Unlocked! Click to read" : `Sanctuary Happiness: ${happinessScore}%`}
             className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition-all ${
               happinessScore >= 100
                 ? 'bg-gradient-to-r from-pink-500 to-rose-400 text-white border-pink-400 shadow-kawaii-glow animate-bounceCute'
@@ -190,33 +190,33 @@ export const Navbar = ({
           >
             <div className="text-center pb-3 border-b border-pink-100 mb-4">
               <h3 className="text-lg font-black text-pastel-berry">
-                Personalize Bestie Celebration 🎀
+                Personalize Rhean's Birthday 💖
               </h3>
               <p className="text-xs text-pastel-berryLight mt-0.5">
-                Customize her name, funny nickname, and sign-off!
+                Customize her name, cute nickname, and your sign-off!
               </p>
             </div>
 
             <form onSubmit={handleSaveSettings} className="space-y-3.5 text-left text-xs font-bold">
               <div>
-                <label className="block text-pastel-berry mb-1">Friend's Name:</label>
+                <label className="block text-pastel-berry mb-1">Girlfriend's Name:</label>
                 <input
                   type="text"
                   value={tempName}
                   onChange={(e) => setTempName(e.target.value)}
                   className="w-full px-3 py-2 rounded-xl border-2 border-pink-200 focus:outline-none focus:border-pink-400 font-semibold"
-                  placeholder="e.g. Ruksana"
+                  placeholder="e.g. Rhean"
                 />
               </div>
 
               <div>
-                <label className="block text-pastel-berry mb-1">Funny Nickname / Title:</label>
+                <label className="block text-pastel-berry mb-1">Sweet / Funny Nickname:</label>
                 <input
                   type="text"
                   value={tempNick}
                   onChange={(e) => setTempNick(e.target.value)}
                   className="w-full px-3 py-2 rounded-xl border-2 border-pink-200 focus:outline-none focus:border-pink-400 font-semibold"
-                  placeholder="e.g. Ruksana Channnn 🎀"
+                  placeholder="e.g. My Pretty Little Pookie 🎀"
                 />
               </div>
 
@@ -227,7 +227,7 @@ export const Navbar = ({
                   value={tempYourName}
                   onChange={(e) => setTempYourName(e.target.value)}
                   className="w-full px-3 py-2 rounded-xl border-2 border-pink-200 focus:outline-none focus:border-pink-400 font-semibold"
-                  placeholder="e.g. Your Partner in Crime"
+                  placeholder="e.g. Your Loving Boyfriend"
                 />
               </div>
 

@@ -5,10 +5,10 @@ import { soundManager } from '../../utils/audioSynth';
 import { Heart, Sparkles, X, Calendar, Camera, RotateCcw } from 'lucide-react';
 
 export const PhotoGallery = () => {
-  // Load photos from config (which has Ruksana's real 9 images)
+  // Load photos from config (Rhean's exclusive 5 photos)
   const [photos, setPhotos] = useState(() => {
     try {
-      const saved = localStorage.getItem('hk_ruksana_photos_v3');
+      const saved = localStorage.getItem('hk_rhean_photos_v1');
       if (saved) {
         const parsed = JSON.parse(saved);
         return BIRTHDAY_CONFIG.PHOTOS.map((p) => {
@@ -18,7 +18,7 @@ export const PhotoGallery = () => {
             image: custom?.image || p.image,
             title: custom?.title || p.title,
             caption: custom?.caption || p.caption,
-            hearts: p.initialHearts || 120,
+            hearts: p.initialHearts || 200,
             isLiked: false,
           };
         });
@@ -26,7 +26,7 @@ export const PhotoGallery = () => {
     } catch (e) {}
     return BIRTHDAY_CONFIG.PHOTOS.map((p) => ({
       ...p,
-      hearts: p.initialHearts || 120,
+      hearts: p.initialHearts || 200,
       isLiked: false,
     }));
   });
@@ -40,10 +40,10 @@ export const PhotoGallery = () => {
 
   const saveCustomPhoto = (id, newImageUrl) => {
     try {
-      const saved = localStorage.getItem('hk_ruksana_photos_v3');
+      const saved = localStorage.getItem('hk_rhean_photos_v1');
       const current = saved ? JSON.parse(saved) : {};
       current[id] = { ...current[id], image: newImageUrl };
-      localStorage.setItem('hk_ruksana_photos_v3', JSON.stringify(current));
+      localStorage.setItem('hk_rhean_photos_v1', JSON.stringify(current));
     } catch (e) {}
   };
 
@@ -55,11 +55,11 @@ export const PhotoGallery = () => {
       prev.map((p) => (p.id === id ? { ...p, image: defaultImg } : p))
     );
     try {
-      const saved = localStorage.getItem('hk_ruksana_photos_v3');
+      const saved = localStorage.getItem('hk_rhean_photos_v1');
       if (saved) {
         const current = JSON.parse(saved);
         delete current[id];
-        localStorage.setItem('hk_ruksana_photos_v3', JSON.stringify(current));
+        localStorage.setItem('hk_rhean_photos_v1', JSON.stringify(current));
       }
     } catch (e) {}
   };
@@ -113,7 +113,7 @@ export const PhotoGallery = () => {
     setImageErrors((prev) => ({ ...prev, [id]: true }));
   };
 
-  const categories = ['All', 'Memes', 'Goofy', 'Relatable', 'Iconic', 'Aesthetic', 'Wholesome', 'Vibes'];
+  const categories = ['All', ...new Set(BIRTHDAY_CONFIG.PHOTOS.map((p) => p.category))];
 
   const filteredPhotos = activeCategory === 'All'
     ? photos
@@ -133,14 +133,14 @@ export const PhotoGallery = () => {
       <div className="text-center mb-8">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-pastel-pinkLight border border-pink-200 text-pastel-pinkDeep text-xs font-bold shadow-sm mb-3">
           <HelloKittyBow className="w-4 h-4" />
-          <span>THE OFFICIAL EXHIBIT</span>
+          <span>RHEAN'S HALL OF FAME</span>
           <HelloKittyBow className="w-4 h-4" />
         </div>
         <h2 className="text-3xl sm:text-4xl font-extrabold text-pastel-berry tracking-tight">
-          The Ruksana Archives 📸✨
+          Why I'm Obsessed With You (Evidence Folder) 💖📸
         </h2>
         <p className="mt-2 text-pastel-berryLight max-w-xl mx-auto text-sm sm:text-base">
-          A hall of fame dedicated to her 99+ chaotic expressions, peak meme eras, and iconic outfits! Click to enlarge and sprinkle some love!
+          Exhibit A through E proving you're simultaneously the prettiest and funniest girlfriend alive. Click any Polaroid to zoom in and shower it with hearts!
         </p>
 
         {/* Category Filter Pills */}
@@ -164,8 +164,8 @@ export const PhotoGallery = () => {
         </div>
       </div>
 
-      {/* Polaroid Grid (3 columns, 9 cards total) */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      {/* Centered Polaroid Flex Grid */}
+      <div className="flex flex-wrap justify-center gap-8">
         {filteredPhotos.map((photo, index) => {
           const hasCustomImg = photo.image && photo.image.trim() !== '' && !imageErrors[photo.id];
           const bursts = floatingHeartBursts[photo.id] || [];
@@ -179,20 +179,20 @@ export const PhotoGallery = () => {
                 setSelectedPhoto(photo);
                 soundManager.playPopSound();
               }}
-              className={`bg-white p-4 pb-5 rounded-3xl border-2 border-pink-200 shadow-kawaii hover:shadow-kawaii-lg hover:-translate-y-2 transition-all duration-300 cursor-pointer relative group ${tilt} hover:rotate-0 flex flex-col justify-between`}
+              className={`w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.4rem)] bg-white p-4 pb-5 rounded-3xl border-2 border-pink-200 shadow-kawaii hover:shadow-kawaii-lg hover:-translate-y-2 transition-all duration-300 cursor-pointer relative group ${tilt} hover:rotate-0 flex flex-col justify-between`}
             >
               {/* Cute Washi Tape on top */}
               <div className="absolute -top-3 left-1/2 -translate-x-1/2 w-20 h-6 bg-pastel-pink/70 border border-white/60 shadow-sm rounded-sm transform -rotate-2 z-20 pointer-events-none" />
 
               {/* Photo Frame Container */}
               <div>
-                <div className="relative overflow-hidden rounded-2xl bg-pastel-snow border border-pink-100 group aspect-[4/3] flex items-center justify-center">
+                <div className="relative overflow-hidden rounded-2xl bg-pastel-snow border border-pink-100 group aspect-square flex items-center justify-center">
                   {hasCustomImg ? (
                     <img
                       src={photo.image}
                       alt={photo.title}
                       onError={() => handleImageError(photo.id)}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                     />
                   ) : (
                     <MemoryFallbackCard index={index} title={photo.title} />
@@ -242,7 +242,7 @@ export const PhotoGallery = () => {
                     </span>
                   </div>
 
-                  <h3 className="font-bold text-base text-pastel-berry mt-1.5 line-clamp-1 group-hover:text-pastel-pinkDeep transition-colors">
+                  <h3 className="font-bold text-base text-pastel-berry mt-1.5 line-clamp-2 group-hover:text-pastel-pinkDeep transition-colors">
                     {photo.title}
                   </h3>
 
@@ -272,7 +272,7 @@ export const PhotoGallery = () => {
                   <button
                     type="button"
                     onClick={(e) => handleSprinkleHearts(photo.id, e)}
-                    title="Sprinkle bestie love on this memory!"
+                    title="Sprinkle love & kisses on this memory!"
                     className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold border transition-all ${
                       photo.isLiked
                         ? 'bg-rose-50 text-rose-500 border-rose-200 shadow-sm'
